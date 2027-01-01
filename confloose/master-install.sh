@@ -3,7 +3,7 @@ install() {
         HOME=~;
     fi;
     if [ -z "$AFS_DIR" ]; then
-        dif="$HOME/.confloose";
+        dir="$HOME/.confloose";
     else
         dir="$AFS_DIR/.confloose";
     fi;
